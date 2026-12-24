@@ -7,7 +7,7 @@ version = "0.1.2"
 edition = "2021"
 authors = ["Vika Rust Contributors"]
 license = "MIT"
-repository = "https://github.com/vikadata/vika.rust"
+repository = "https://github.com/vikadata/vika-cli"
 
 [workspace.dependencies]
 reqwest = { version = "0.12", default-features = false, features = ["json", "multipart", "rustls-tls"] }
