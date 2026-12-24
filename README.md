@@ -1,11 +1,11 @@
-# vika.rust
+# vika-cli
 
 Rust monorepo for the [Vika](https://vika.cn) (vikadata) API.
 
 | Crate | Description |
 |-------|-------------|
 | [`vika-sdk`](crates/vika-sdk) | Rust SDK library |
-| [`vika-cli`](crates/vika-cli) | CLI tool — designed for AI agents |
+| [`vikacli`](crates/vika-cli) | CLI tool — designed for AI agents |
 
 ---
 
@@ -15,7 +15,7 @@ Rust monorepo for the [Vika](https://vika.cn) (vikadata) API.
 
 **Option 1 — Download pre-built binary (recommended)**
 
-Go to the [Releases page](https://github.com/vikadata/vika.rust/releases) and download the binary for your platform:
+Go to the [Releases page](https://github.com/vikadata/vika-cli/releases) and download the binary for your platform:
 
 | Platform | File |
 |----------|------|
@@ -38,7 +38,7 @@ vika --version
 
 ```bash
 # Requires Rust: https://rustup.rs
-cargo install --git https://github.com/vikadata/vika.rust vika-cli
+cargo install --git https://github.com/vikadata/vika-cli vikacli
 ```
 
 ### Get your API Token
@@ -245,8 +245,8 @@ vika <command>
 ## Development
 
 ```bash
-git clone https://github.com/vikadata/vika.rust
-cd vika.rust
+git clone https://github.com/vikadata/vika-cli
+cd vika-cli
 cargo test --workspace   # runs 37 tests (unit + mock integration, no API key needed)
 cargo build --workspace
 ```
